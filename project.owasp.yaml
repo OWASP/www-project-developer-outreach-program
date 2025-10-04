@@ -1,0 +1,22 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Vandana Verma
+    email: vandana.verma@owasp.org
+    github: vermava
+  - name: Sachin Verma
+    email: sachin.verma@owasp.org
+level: 2
+name: OWASP AppSec Days Developer Outreach Program
+pitch: Developer Outreach Program by OWASP
+repositories:
+  - name: www-project-developer-outreach-program
+    url: https://github.com/OWASP/www-project-developer-outreach-program
+    description: OWASP Foundation Web Repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-developer-outreach-program
