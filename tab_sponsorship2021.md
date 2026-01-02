@@ -14,7 +14,7 @@ Date : 24th July, 2021
 
 **What is OWASP**
 
-The Open Web Application Security Project<sup>®</sup> (OWASP) is a
+The Open Worldwide Application Security Project<sup>®</sup> (OWASP) is a
 non-profit foundation that works to improve the security of software.
 Through community-led open-source software projects, hundreds of local
 chapters worldwide, tens of thousands of members, and leading
